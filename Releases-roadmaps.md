@@ -1,5 +1,5 @@
 # 4.0
-***
+
 ## Due for release: second quarter, 2016
 
 * New internal configuration system
