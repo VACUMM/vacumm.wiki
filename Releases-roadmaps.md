@@ -3,9 +3,9 @@
 ### Branches: arakawa_dxy
 
 * Generic multi-grid operators.
-* Application to the vacumm.data.misc.arakawa module (to be moved to vacumm.misc.arakawa?).
-* Application to the vacumm.diag diagnostics.
-* Application to the vacumm.data.misc.dataset classes.
+* Application to the `vacumm.data.misc.arakawa` module (to be moved to `vacumm.misc.arakawa`?).
+* Application to the` vacumm.diag` diagnostics.
+* Application to the `vacumm.data.misc.dataset` classes.
 
 
 # 4.0
