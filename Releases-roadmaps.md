@@ -17,3 +17,4 @@
 * Flattening and re-organisation of [vacumm.misc](http://www.ifremer.fr/vacumm/library/misc.html) .
 * Suppressing of `lib/fortran` and moving `lib/python` to `lib`.
 * Moving `doc/sphinx` to `doc`?
+* Rename <plot>2 functions to <plot>
